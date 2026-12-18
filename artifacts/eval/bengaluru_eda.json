@@ -1,0 +1,150 @@
+{
+  "total_days": 2922,
+  "rainy_days": 1631,
+  "dry_days": 1291,
+  "rainy_day_pct": 55.82,
+  "mean_rainfall_mm": 2.983,
+  "max_rainfall_mm": 69.6,
+  "descriptive_stats": {
+    "rainfall_mm": {
+      "count": 2922.0,
+      "mean": 2.983,
+      "std": 5.675,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.4,
+      "75%": 3.5,
+      "max": 69.6
+    },
+    "temperature_c": {
+      "count": 2922.0,
+      "mean": 23.299,
+      "std": 2.178,
+      "min": 17.7,
+      "25%": 21.9,
+      "50%": 22.85,
+      "75%": 24.4,
+      "max": 31.5
+    },
+    "humidity_pct": {
+      "count": 2922.0,
+      "mean": 70.185,
+      "std": 14.847,
+      "min": 26.0,
+      "25%": 60.0,
+      "50%": 75.0,
+      "75%": 82.0,
+      "max": 96.0
+    },
+    "pressure_hpa": {
+      "count": 2922.0,
+      "mean": 911.683,
+      "std": 2.281,
+      "min": 904.5,
+      "25%": 910.0,
+      "50%": 911.7,
+      "75%": 913.4,
+      "max": 917.7
+    }
+  },
+  "correlation_matrix": {
+    "rainfall_mm": {
+      "rainfall_mm": 1.0,
+      "temperature_c": -0.1747,
+      "humidity_pct": 0.4951,
+      "pressure_hpa": -0.3882
+    },
+    "temperature_c": {
+      "rainfall_mm": -0.1747,
+      "temperature_c": 1.0,
+      "humidity_pct": -0.5576,
+      "pressure_hpa": -0.0254
+    },
+    "humidity_pct": {
+      "rainfall_mm": 0.4951,
+      "temperature_c": -0.5576,
+      "humidity_pct": 1.0,
+      "pressure_hpa": -0.4942
+    },
+    "pressure_hpa": {
+      "rainfall_mm": -0.3882,
+      "temperature_c": -0.0254,
+      "humidity_pct": -0.4942,
+      "pressure_hpa": 1.0
+    }
+  },
+  "monthly_rainfall": [
+    {
+      "month": 1,
+      "mean": 0.35,
+      "sum": 86.2,
+      "max": 27.2
+    },
+    {
+      "month": 2,
+      "mean": 0.16,
+      "sum": 35.3,
+      "max": 10.3
+    },
+    {
+      "month": 3,
+      "mean": 0.54,
+      "sum": 134.5,
+      "max": 23.8
+    },
+    {
+      "month": 4,
+      "mean": 1.06,
+      "sum": 254.6,
+      "max": 22.6
+    },
+    {
+      "month": 5,
+      "mean": 3.95,
+      "sum": 978.7,
+      "max": 36.6
+    },
+    {
+      "month": 6,
+      "mean": 4.15,
+      "sum": 996.6,
+      "max": 28.0
+    },
+    {
+      "month": 7,
+      "mean": 5.92,
+      "sum": 1468.7,
+      "max": 64.9
+    },
+    {
+      "month": 8,
+      "mean": 5.12,
+      "sum": 1268.8,
+      "max": 39.6
+    },
+    {
+      "month": 9,
+      "mean": 4.76,
+      "sum": 1142.2,
+      "max": 32.9
+    },
+    {
+      "month": 10,
+      "mean": 5.56,
+      "sum": 1378.0,
+      "max": 55.6
+    },
+    {
+      "month": 11,
+      "mean": 2.91,
+      "sum": 697.9,
+      "max": 69.6
+    },
+    {
+      "month": 12,
+      "mean": 1.11,
+      "sum": 274.4,
+      "max": 35.0
+    }
+  ]
+}

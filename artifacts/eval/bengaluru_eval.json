@@ -1,0 +1,112 @@
+{
+  "location_slug": "bengaluru",
+  "location_meta": {
+    "display_name": "Bengaluru, India",
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "filename": "bengaluru_weather.csv",
+    "source": "Open-Meteo Historical Archive (ERA5 Reanalysis)"
+  },
+  "inspection": {
+    "row_count": 2922,
+    "column_names": [
+      "date",
+      "rainfall_mm",
+      "temperature_c",
+      "humidity_pct",
+      "pressure_hpa"
+    ],
+    "date_min": "2018-01-01",
+    "date_max": "2025-12-31",
+    "missing_counts": {
+      "date": 0,
+      "rainfall_mm": 0,
+      "temperature_c": 0,
+      "humidity_pct": 0,
+      "pressure_hpa": 0
+    },
+    "duplicate_dates": 0,
+    "is_chronological": true
+  },
+  "cleaning_report": {
+    "raw_rows": 2922,
+    "duplicates_removed": 0,
+    "invalid_dates_dropped": 0,
+    "missing_values_filled": 0,
+    "final_rows": 2922,
+    "date_start": "2018-01-01",
+    "date_end": "2025-12-31"
+  },
+  "split_sizes": {
+    "train_rows": 2045,
+    "val_rows": 438,
+    "test_rows": 439,
+    "train_sequences": 2015,
+    "val_sequences": 408,
+    "test_sequences": 409
+  },
+  "training_config": {
+    "window_size": 30,
+    "features": [
+      "rainfall_mm",
+      "temperature_c",
+      "humidity_pct",
+      "pressure_hpa"
+    ],
+    "batch_size": 16,
+    "max_epochs": 40,
+    "epochs_ran": 37,
+    "best_val_loss": 0.003561,
+    "optimizer": "Adam(lr=0.001)",
+    "loss": "mse"
+  },
+  "n_test_samples": 409,
+  "lstm": {
+    "rmse": 4.3649,
+    "mae": 2.3734,
+    "r2": 0.2666
+  },
+  "persistence": {
+    "rmse": 5.3028,
+    "mae": 2.579,
+    "r2": -0.0824
+  },
+  "rmse_improvement_vs_persistence_pct": 17.69,
+  "error_summary": {
+    "mean_error_mm": -0.1143,
+    "std_error_mm": 4.3634,
+    "median_abs_error_mm": 1.2292,
+    "p95_abs_error_mm": 8.1645,
+    "max_abs_error_mm": 32.2259
+  },
+  "intensity_breakdown": [
+    {
+      "category": "No Rain",
+      "actual_days": 182,
+      "predicted_days": 0,
+      "mae_mm": 0.8066,
+      "rmse_mm": 1.3719
+    },
+    {
+      "category": "Light",
+      "actual_days": 212,
+      "predicted_days": 409,
+      "mae_mm": 2.8,
+      "rmse_mm": 3.7174
+    },
+    {
+      "category": "Moderate",
+      "actual_days": 15,
+      "predicted_days": 0,
+      "mae_mm": 15.3545,
+      "rmse_mm": 17.3596
+    },
+    {
+      "category": "Heavy",
+      "actual_days": 0,
+      "predicted_days": 0,
+      "mae_mm": null,
+      "rmse_mm": null
+    }
+  ]
+}
